@@ -20,7 +20,8 @@ the bars.
 
 ## Requirements
 
-- Windows 10/11 or an Arch based linux distro
+- Windows 10/11 or 
+an Arch based linux distro ( see [list.txt](https://github.com/Guter-Mensch/el-sounder/blob/source/list.txt) )
 
 ## Project layout
 
