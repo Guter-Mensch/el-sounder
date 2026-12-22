@@ -1,0 +1,20 @@
+Windows Versions :
+• Win 10
+• Win 11
+
+Linux distros :
+• Arch Linux
+• CachyOS
+• EndeavourOS
+• Manjaro
+• Garuda Linux
+• SteamOS (not tested)
+• ArcoLinux
+• Artix Linux (not tested)
+• RebornOS
+• Bluestar Linux
+• Mabox Linux
+• Archcraft
+• Athena OS
+• BlackArch Linux
+• Parabola GNU/Linux-libre
