@@ -45,7 +45,7 @@ resources/    icon + fonts
 - $\color{gray}{\text{"Only Spotify" mode uses Windows' per-process loopback API, which}}$
   $\color{gray}{\text{needs Windows 10 build 20348+. On older builds it falls back to}}$
   $\color{gray}{\text{showing nothing rather than silently mixing in other apps' audio.}}$
-
+- $\color{red}{\text{CURRENTLY NOT AVAILABLE ! - WORK IN PROGRESS}}$
 ## $\color{green}{\text{how to install}}$
 - go on this link : https://github.com/Guter-Mensch/el-sounder-Installer/releases/tag/Installer
 - downlaod the file and start it -> $\color{dark_gray}{\text{Windows may show a SmartScreen warning; click "More info" → "Run anyway".}}$
