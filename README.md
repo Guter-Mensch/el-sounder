@@ -20,8 +20,7 @@ the bars.
 
 ## Requirements
 
-- Windows 10/11
-   - sitenote : im working on linux support ;)
+- Windows 10/11 or an Arch based linux distro
 
 ## Project layout
 
@@ -35,8 +34,6 @@ ui/           the overlay window, animation state, and the renderers
 config/       settings (load/save/presets) + translations
 resources/    icon + fonts
 ```
-
-Settings are stored at `%APPDATA%\ElSounder\settings.json`.
 
 ## Notes
 
@@ -52,7 +49,7 @@ Settings are stored at `%APPDATA%\ElSounder\settings.json`.
 
 ## $\color{green}{\text{how to install}}$
 - go on this link : https://github.com/Guter-Mensch/el-sounder-Installer/releases/tag/Installer
-- downlaod the .exe and start it -> $\color{dark_gray}{\text{Windows may show a SmartScreen warning; click "More info" → "Run anyway".}}$
+- downlaod the file and start it -> $\color{dark_gray}{\text{Windows may show a SmartScreen warning; click "More info" → "Run anyway".}}$
 - $\color{gold}{\text{done !}}$ 
 - for more infos or question as well bugreports come on my discord : https://discord.gg/ed43SVr4YR
 
